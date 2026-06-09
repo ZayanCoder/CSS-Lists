@@ -1,0 +1,58 @@
+img{
+    width: 1200px;
+    height: 500px;
+}
+.pic{
+    padding: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+.table{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.table-container{
+    width: 95%;
+    margin: auto;
+    background: white;
+    padding: 10px;
+}
+
+h2{
+    margin-bottom: 15px;
+    font-size: 32px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead{
+    background-color: black;
+    color: white;
+}
+
+th{
+    padding: 10px;
+    border: 1px solid #000;
+    text-align: center;
+}
+
+td{
+    border: 1px solid #ccc;
+    padding: 20px;
+    vertical-align: middle;
+}
+
+ul{
+    padding-left: 20px;
+}
+
+li{
+    margin-bottom: 15px;
+}
+tbody li{
+    text-decoration: underline;
+}
